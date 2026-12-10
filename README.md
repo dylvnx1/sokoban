@@ -19,6 +19,19 @@ qui doit rester a côté de `main.py`.
 | R | Recommencer le niveau |
 | Échap | Quitter le jeu |
 
+## Représentation interne des niveaux
+Chaque niveau est lu depuis un fichier .txt, au format standard Sokoban
+
+Chaque niveau est lu depuis un fichier .txt, au format standard Sokoban
+(`#` mur, espace sol, `.` cible, `$` caisse, `*` caisse sur cible, `@` joueur, `+` joueur sur cible).
+
+Le niveau est ensuite séparé en deux parties :
+- **Le decor**, qui ne bouge jamais, est ranger dans `self.grille` : une liste de listes
+  de caractères (une liste par ligne). Elle ne contient que les murs et le sol.
+- **Les éléments du jeu** sont rangés sous forme de positions `(x, y)` :
+  `self.joueur` pour le joueur, `self.caisses` pour la liste des caisses
+  et `self.cibles` pour la liste des cibles.
+
 ## Groupe
 - Tristan
 - Lydie
