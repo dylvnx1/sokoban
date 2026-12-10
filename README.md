@@ -3,7 +3,7 @@
 ## Description
 Le but du jeu est de pousser toutes les caisses sur les cibles. Le joueur ne peut
 pousser qu'une caisse à la fois et ne peut jamais en tirer. Il existe 3 niveaux et des difficultés différent.
-Le jeu contient 3 niveaux qui s'enchaînent, du plus simple au plus difficile.
+Pyxel Push est un jeu de type sokoban developpé en Python avec la bibliotheque pyxel.
 
 ## Installation et lancement
 1. Installer Python
