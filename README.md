@@ -6,7 +6,7 @@ pousser qu'une caisse à la fois et ne peut jamais en tirer. Il existe 3 niveaux
 Pyxel Push est un jeu de type sokoban developpé en Python avec la bibliotheque pyxel.
 
 ## Installation et lancement
-1. Installer Python
+1. Installer Python : https://www.python.org/downloads/  
 2. Installer Pyxel : `python -m pip install pyxel`
 3. Lancer le jeu : `python main.py`
 
