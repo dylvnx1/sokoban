@@ -1,9 +1,9 @@
 import pyxel
 import os
 
-width = 240
-height = 180
-hud_height = 50     #pour eviter de superposer le texte et la grille
+width = 400
+height = 280
+hud_height = 70     #pour eviter de superposer le texte et la grille
 
 class App:
 
